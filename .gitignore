@@ -1,0 +1,7 @@
+# Exportierte 3D-Druckdateien
+*.stl
+*.3mf
+
+# Editor- und OpenSCAD-Sicherungen
+*~
+*.scad.bak

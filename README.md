@@ -1,7 +1,11 @@
 # Garden Marker
 
-Parametric garden marker made with OpenSCAD. Customize the label and dimensions in `garden_marker.scad`, then render and export it as an STL for 3D printing.
+Parametrisches Pflanzenschild für den 3D-Druck, erstellt mit OpenSCAD.
+
+Passe Beschriftung und Abmessungen in `garden_marker.scad` an und exportiere das Modell als STL-Datei.
 
 ## YouTube
 
-[PixelEDI on YouTube](https://youtube.com/@pixeledi)
+[PixelEDI auf YouTube](https://youtube.com/@pixeledi)
+
+Weitere Projekte findest du auf [pixeledi.eu](https://pixeledi.eu).
